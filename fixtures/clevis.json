@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "source_file": "clevis.step",
+  "scale": {
+    "volume_mm3": 1712743.57,
+    "surface_area_mm2": 111999.72,
+    "bbox_mm": {
+      "x": 255.906,
+      "y": 118.146,
+      "z": 59.055
+    },
+    "max_dim_mm": 255.906,
+    "min_dim_mm": 59.055
+  },
+  "shape": {
+    "solid_count": 1,
+    "fill_ratio": 0.9593,
+    "aspect_ratio": 4.333,
+    "principal_moments": [
+      2404286084.7,
+      9626126324.2,
+      11024356208.5
+    ],
+    "moment_ratios": [
+      0.2181,
+      0.8732
+    ]
+  },
+  "topology": {
+    "surface_type_ratios": {
+      "Plane": 0.9584,
+      "Cone": 0.0029,
+      "Cylinder": 0.0387
+    },
+    "orthogonal_plane_ratio": 0.9584,
+    "distinct_normal_axes": 3,
+    "hole_count": 12,
+    "concave_half_count": 0,
+    "concave_fillet_count": 0,
+    "min_hole_radius_mm": 3.8701,
+    "max_hole_depth_mm": 19.685,
+    "min_internal_radius_mm": 3.8701
+  },
+  "sanity": {
+    "unit_suspect": false,
+    "reason": null
+  },
+  "warnings": [],
+  "runtime_s": 0.055,
+  "fingerprint": {
+    "exact_hash": "597c25fb7cebc98f2425198d66adc062fd2c6d73",
+    "vector": [
+      0.4617,
+      0.2308,
+      0.9593,
+      0.9584,
+      0.0387,
+      0.0029,
+      0.9584,
+      0.2181,
+      0.8732,
+      0.1875,
+      0.0151
+    ],
+    "vector_keys": [
+      "prop_mid",
+      "prop_min",
+      "fill_ratio",
+      "r_plane",
+      "r_cylinder",
+      "r_cone",
+      "ortho_plane_ratio",
+      "mom_r1",
+      "mom_r2",
+      "hole_density_norm",
+      "fineness"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cnc-estimator",
+  "version": "0.1.0",
+  "description": "CNC machining cost and DFM estimation engine — geometry features in, cost estimate and manufacturability checklist out.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["cnc", "machining", "cost-estimation", "dfm", "manufacturing", "pricing"],
+  "scripts": {
+    "demo": "tsx demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.4",
+    "typescript": "^5"
+  }
+}

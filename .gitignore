@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+
+# Maintainer-only sync script (refreshes src/ + fixtures from the dev copy).
+sync.mjs

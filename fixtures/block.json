@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "source_file": "block.step",
+  "scale": {
+    "volume_mm3": 60,
+    "surface_area_mm2": 94,
+    "bbox_mm": {
+      "x": 3,
+      "y": 4,
+      "z": 5
+    },
+    "max_dim_mm": 5,
+    "min_dim_mm": 3
+  },
+  "shape": {
+    "solid_count": 1,
+    "fill_ratio": 1,
+    "aspect_ratio": 1.667,
+    "principal_moments": [
+      125,
+      170,
+      205
+    ],
+    "moment_ratios": [
+      0.6098,
+      0.8293
+    ]
+  },
+  "topology": {
+    "surface_type_ratios": {
+      "Plane": 1
+    },
+    "orthogonal_plane_ratio": 1,
+    "distinct_normal_axes": 3,
+    "hole_count": 0,
+    "concave_half_count": 0,
+    "concave_fillet_count": 0,
+    "min_hole_radius_mm": 0,
+    "max_hole_depth_mm": 0,
+    "min_internal_radius_mm": 0
+  },
+  "sanity": {
+    "unit_suspect": false,
+    "reason": null
+  },
+  "warnings": [],
+  "runtime_s": 0.007,
+  "fingerprint": {
+    "exact_hash": "586c7c3a1deeaca8c030d1dc4ff7668457b6ce83",
+    "vector": [
+      0.8,
+      0.6,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0.6098,
+      0.8293,
+      0,
+      0
+    ],
+    "vector_keys": [
+      "prop_mid",
+      "prop_min",
+      "fill_ratio",
+      "r_plane",
+      "r_cylinder",
+      "r_cone",
+      "ortho_plane_ratio",
+      "mom_r1",
+      "mom_r2",
+      "hole_density_norm",
+      "fineness"
+    ]
+  }
+}
